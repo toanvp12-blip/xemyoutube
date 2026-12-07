@@ -52,8 +52,8 @@ gzip -9c Packages > Packages.gz
 zstd -19 -f Packages -o Packages.zst
 
 cat <<EOF > Release
-Origin: XemYouTube
-Label: XemYouTube
+Origin: opado
+Label: opado
 Suite: stable
 Version: 2.7.0
 Codename: ios

@@ -31,8 +31,8 @@ jobs:
           zstd -q -c19 Packages > Packages.zst
 
           cat << 'EOF' > Release
-          Origin: XemYouTube
-          Label: XemYouTube
+          Origin: opado
+          Label: opado
           Suite: stable
           Version: 1.0
           Codename: ios
