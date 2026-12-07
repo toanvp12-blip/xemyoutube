@@ -1,14 +1,30 @@
+Package: com.toanvp12.carplaydual
+Version: 0.1.1
+Architecture: iphoneos-arm64
+Maintainer: toanvp12
+Installed-Size: 236
+Depends: firmware (>= 16.0), mobilesubstrate
+Conflicts: com.xemyoutube
+Filename: debs2/com.toanvp12.carplaydual_0.1.1_iphoneos-arm64.deb
+Size: 13988
+MD5sum: 22da499e37ef8d21e56301ab35661324
+SHA1: 62437f6686defd58e139181bb1efa912b66e1975
+SHA256: 924f30eb29830de96ba7ccd8c5042ff72945b2082ec0c8eaab789c816fb9d2b7
+Section: Tweaks
+Description: Bang dieu khien chia doi cho CarPlay
+Name: CarPlay Dual
+
 Package: com.xemyoutube
 Version: 2.7.0
-Architecture: iphoneos-arm64e
+Architecture: iphoneos-arm64
 Maintainer: XemYouTube
 Installed-Size: 352
 Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs2/com.xemyoutube_2.7.0_iphoneos-arm64e.deb
+Filename: debs2/com.xemyoutube_2.7.0_iphoneos-arm64.deb
 Size: 48616
-MD5sum: a67c05f30090fc57818972f2c43c9936
-SHA1: e0e48a0f6c3eb4efa6ed4c87b606f54dcf6e9f46
-SHA256: e07dc7ed4826253f54213e62e2dd77f9390290d739778accc51f64c2c449ce34
+MD5sum: ea4c2196c785aad5ae3853f57a17e434
+SHA1: 76d3717f3f05d050ce108c3d64f83143de980758
+SHA256: 3f9c2b79c02d40b3fb487cab799dfe828ed737fa51bd1549afe35257cf25e345
 Section: Tweaks
 Description: Chay song song app goc da cua so y nhu SidePlay2
 Author: XemYouTube
@@ -32,33 +48,17 @@ Name: XemYouTube (SidePlay2 Live Mirror)
 
 Package: com.xemyoutube
 Version: 2.7.0
-Architecture: iphoneos-arm64
+Architecture: iphoneos-arm64e
 Maintainer: XemYouTube
 Installed-Size: 352
 Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs2/com.xemyoutube_2.7.0_iphoneos-arm64.deb
+Filename: debs2/com.xemyoutube_2.7.0_iphoneos-arm64e.deb
 Size: 48616
-MD5sum: ea4c2196c785aad5ae3853f57a17e434
-SHA1: 76d3717f3f05d050ce108c3d64f83143de980758
-SHA256: 3f9c2b79c02d40b3fb487cab799dfe828ed737fa51bd1549afe35257cf25e345
+MD5sum: a67c05f30090fc57818972f2c43c9936
+SHA1: e0e48a0f6c3eb4efa6ed4c87b606f54dcf6e9f46
+SHA256: e07dc7ed4826253f54213e62e2dd77f9390290d739778accc51f64c2c449ce34
 Section: Tweaks
 Description: Chay song song app goc da cua so y nhu SidePlay2
 Author: XemYouTube
 Name: XemYouTube (SidePlay2 Live Mirror)
-
-Package: com.toanvp12.carplaydual
-Name: CarPlay Dual
-Description: Bang dieu khien chia doi cho CarPlay
-Maintainer: toanvp12
-Section: Tweaks
-Depends: firmware (>= 16.0), mobilesubstrate
-Conflicts: com.xemyoutube
-Architecture: iphoneos-arm64
-Version: 0.1.1
-Installed-Size: 236
-Filename: debs2/com.toanvp12.carplaydual_0.1.1_iphoneos-arm64.deb
-Size: 13988
-MD5sum: 22da499e37ef8d21e56301ab35661324
-SHA1: 62437f6686defd58e139181bb1efa912b66e1975
-SHA256: 924f30eb29830de96ba7ccd8c5042ff72945b2082ec0c8eaab789c816fb9d2b7
 
