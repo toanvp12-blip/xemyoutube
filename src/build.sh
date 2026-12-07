@@ -18,7 +18,7 @@ rm -rf /tmp/sdks.zip /tmp/sdks-master
 
 cd src
 chmod 0755 layout/DEBIAN/postinst
-rm -rf ../public/debs2
+rm -f ../public/debs2/com.xemyoutube_*.deb
 mkdir -p ../public/debs2
 
 # 1. Bien dich Rootful (iphoneos-arm)
