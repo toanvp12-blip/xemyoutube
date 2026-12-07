@@ -16,31 +16,15 @@ Name: CarPlay Dual
 
 Package: com.xemyoutube
 Version: 2.7.0
-Architecture: iphoneos-arm64
-Maintainer: XemYouTube
-Installed-Size: 352
-Depends: firmware (>= 15.0), mobilesubstrate
-Filename: debs2/com.xemyoutube_2.7.0_iphoneos-arm64.deb
-Size: 48616
-MD5sum: ea4c2196c785aad5ae3853f57a17e434
-SHA1: 76d3717f3f05d050ce108c3d64f83143de980758
-SHA256: 3f9c2b79c02d40b3fb487cab799dfe828ed737fa51bd1549afe35257cf25e345
-Section: Tweaks
-Description: Chay song song app goc da cua so y nhu SidePlay2
-Author: XemYouTube
-Name: XemYouTube (SidePlay2 Live Mirror)
-
-Package: com.xemyoutube
-Version: 2.7.0
 Architecture: iphoneos-arm
 Maintainer: XemYouTube
 Installed-Size: 352
 Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs2/com.xemyoutube_2.7.0_iphoneos-arm.deb
-Size: 48428
-MD5sum: 067bf4a2a5da59b0b9f596167391bc31
-SHA1: 1b2a04a746cc2fbc8ad4cf94874e8a6273c55d8f
-SHA256: c765a4d05d81246f8a1ef15b75d40a308fde7b492f0702571441eea9beacd200
+Size: 48680
+MD5sum: b0561fb8ae9637a546d74941672d1e90
+SHA1: 33509b65f2e5de6f77a1a1f259da27d18f7f46ba
+SHA256: 9d01867d512b84dd0ecc1676a57c10c72e92c0d9922b50c124a85f5966df515a
 Section: Tweaks
 Description: Chay song song app goc da cua so y nhu SidePlay2
 Author: XemYouTube
@@ -53,10 +37,26 @@ Maintainer: XemYouTube
 Installed-Size: 352
 Depends: firmware (>= 15.0), mobilesubstrate
 Filename: debs2/com.xemyoutube_2.7.0_iphoneos-arm64e.deb
-Size: 48616
-MD5sum: a67c05f30090fc57818972f2c43c9936
-SHA1: e0e48a0f6c3eb4efa6ed4c87b606f54dcf6e9f46
-SHA256: e07dc7ed4826253f54213e62e2dd77f9390290d739778accc51f64c2c449ce34
+Size: 48480
+MD5sum: 65139ac71047b616121b5de421ed10a5
+SHA1: c345534da2af1e77ee48ef9c15d6b3da368b6d35
+SHA256: d10621923e527ddd71ae504e85f959e8c9f41f29c14545a47cd891ecd3b246b8
+Section: Tweaks
+Description: Chay song song app goc da cua so y nhu SidePlay2
+Author: XemYouTube
+Name: XemYouTube (SidePlay2 Live Mirror)
+
+Package: com.xemyoutube
+Version: 2.7.0
+Architecture: iphoneos-arm64
+Maintainer: XemYouTube
+Installed-Size: 352
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs2/com.xemyoutube_2.7.0_iphoneos-arm64.deb
+Size: 48480
+MD5sum: aa5060617944cddecb90349389fc3a89
+SHA1: da255bb859996bca66b233eb877def8e6b75ea69
+SHA256: 0b3aeeec6ca6abf27248d3e2c2a97c8e1fff7e653069c799035609c905bc048b
 Section: Tweaks
 Description: Chay song song app goc da cua so y nhu SidePlay2
 Author: XemYouTube

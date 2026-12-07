@@ -1,8 +1,16 @@
 Origin: opado
 Label: opado
 Suite: stable
-Version: 1.0
+Version: 2.7.0
 Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: Kho luu tru chinh thuc cua XemYouTube Tweak
+Description: Kho luu tru XemYouTube CarPlay
+MD5Sum:
+ e443e4aab3190fff8b5d98ccd36768f2 2085 Packages
+ 469a52a77a878606a907b61e2c132bce 800 Packages.gz
+ 32fb06c9812e77dfbaf056aa1ca52820 772 Packages.zst
+SHA256:
+ 7bb8bf993e88dcdb724d6b625f30b10ddb13805a6fd26cf8ef6c77fd3664af92 2085 Packages
+ 16bb409350dd4c13e4bd0bab06fb5ee3ec796ac7134b5d394a0325c02b26b2e1 800 Packages.gz
+ 255f11e5cd9fd17e9397b12912371e087291d40e1acab172278495c737b28670 772 Packages.zst
